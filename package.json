@@ -1,0 +1,15 @@
+{
+  "name": "nextjs-crypto-scam-check",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start"
+  },
+  "dependencies": {
+    "next": "^14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}
